@@ -1,0 +1,51 @@
+<%- include('partials/header', { title: 'Sign Up' }) %>
+
+<div class="container">
+  <div class="card auth-card shadow">
+    <div class="card-body p-4">
+      <h2 class="text-center mb-4">Sign Up</h2>
+
+      <% if (errors && errors.length > 0) { %>
+        <div class="alert alert-danger">
+          <ul class="mb-0">
+            <% errors.forEach(function(err) { %>
+              <li><%= err %></li>
+            <% }); %>
+          </ul>
+        </div>
+      <% } %>
+
+      <form action="/signup" method="POST">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" name="name"
+                 value="<%= formData.name || '' %>" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" name="email"
+                 value="<%= formData.email || '' %>" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" name="password" required>
+        </div>
+
+        <div class="mb-3">
+          <label for="confirmPassword" class="form-label">Confirm Password</label>
+          <input type="password" class="form-control" id="confirmPassword" name="confirmPassword" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+      </form>
+
+      <p class="text-center mt-3">
+        Already have an account? <a href="/login">Login</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+<%- include('partials/footer') %>

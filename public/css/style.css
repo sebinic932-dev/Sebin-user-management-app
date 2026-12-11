@@ -1,0 +1,41 @@
+/* Simple custom styles — Bootstrap handles most of the layout */
+
+body {
+  background-color: #f8f9fa;
+}
+
+.auth-card {
+  max-width: 450px;
+  margin: 80px auto;
+}
+
+.home-card {
+  max-width: 600px;
+  margin: 60px auto;
+}
+
+.admin-sidebar {
+  min-height: calc(100vh - 56px);
+  background-color: #343a40;
+}
+
+.admin-sidebar a {
+  color: #adb5bd;
+  text-decoration: none;
+  display: block;
+  padding: 10px 20px;
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+  color: #fff;
+  background-color: #495057;
+}
+
+.table-actions {
+  white-space: nowrap;
+}
+
+.search-box {
+  max-width: 400px;
+}

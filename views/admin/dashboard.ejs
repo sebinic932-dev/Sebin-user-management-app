@@ -1,0 +1,39 @@
+<%- include('../partials/header', { title: 'Admin Dashboard' }) %>
+
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <span class="navbar-brand">Admin Panel</span>
+    <div>
+      <span class="text-light me-3"><%= user.name %></span>
+      <a href="/admin/logout" class="btn btn-outline-light btn-sm">Logout</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-2 admin-sidebar p-0">
+      <a href="/admin/dashboard" class="active">Dashboard</a>
+      <a href="/admin/users">Manage Users</a>
+    </div>
+
+    <div class="col-md-10 p-4">
+      <h2>Dashboard</h2>
+      <p class="text-muted">Welcome, <%= user.name %>! You are logged in as an admin.</p>
+
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Manage Users</h5>
+              <p class="card-text">View, create, edit, and delete users.</p>
+              <a href="/admin/users" class="btn btn-primary">Go to Users</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%- include('../partials/footer') %>
