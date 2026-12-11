@@ -151,3 +151,22 @@ This project was developed as part of practical full-stack web development train
 **Sebin I C**
 
 - GitHub: https://github.com/sebinic932-dev
+
+
+## Screenshots
+
+### User Application
+
+![Login Page](screenshot/user-login.png)
+
+![Signup Page](screenshot/user-signup.png)
+
+![Home Page](screenshot/user-home.png)
+
+### Admin Panel
+
+![Admin Login](screenshot/admin-login-page.png)
+
+![Admin Dashboard](screenshot/admin-dashboard.png)
+
+![User Management](screenshot/admin-users.png)
